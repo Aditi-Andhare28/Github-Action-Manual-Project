@@ -1,0 +1,28 @@
+name: My First Manual Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    name: My First Job
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Welcome Message
+        run: echo "Hello! Welcome to GitHub Actions"
+
+      - name: Show Current Date
+        run: date
+
+      - name: Show Runner Information
+        run: uname -a
+
+      - name: List Project Files
+        run: ls -la
+
+      - name: Project Completed
+        run: echo "My First GitHub Actions Project Completed Successfully!"
